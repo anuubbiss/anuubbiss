@@ -1,10 +1,13 @@
+<p align="center"><img src="slides/cover.png" alt="Dima: Telegram bots, AI agents and automation for small business" width="100%"></p>
+
 # Hi, I'm Dima 👋
 
-**Telegram bots & AI automation developer** — Python · Claude API · Gemini · Telegram Bot API · Google Sheets · GitHub Actions.
+**I build Telegram bots, AI agents and automation for small business** under the name NordConnection.
+Small systems that do real work on their own: they find, evaluate, create and deliver the result to Telegram, where a human makes the final decision.
 
-I build small AI systems that do real work on their own: find, evaluate, create and deliver — and report to Telegram, where a human makes the final decision.
+**Stack:** Python · Claude API · Gemini · Telegram Bot API · Google Sheets · GitHub Actions · Remotion · FFmpeg
 
-🇷🇺 [Русская версия](README_RU.md)
+📬 **Contact:** [Telegram](https://t.me/nordsolution) · nordconnection9990@gmail.com &nbsp;|&nbsp; 🇷🇺 [Русская версия](README_RU.md)
 
 > Source code of these projects is private. A live demo or a code walkthrough is available on request.
 
@@ -12,71 +15,69 @@ I build small AI systems that do real work on their own: find, evaluate, create 
 
 ## 🎥 NordStudiobot — an AI video studio run from Telegram
 
-**Problem:** a small studio needs a steady flow of quality short videos for social media, and has no editor, designer or time.
-**Solution:** one dry line of an idea in Telegram → a finished 60-second vertical explainer, a cover and ready-to-post texts for five platforms. The pipeline writes the story, repairs it, draws missing backgrounds and props, voices, edits and grades its own result before a human sees it.
+One dry line of an idea in Telegram becomes a finished 60-second vertical video, a cover and ready-to-post texts for five platforms. The pipeline writes the story, repairs it, draws missing backgrounds and props, voices, edits and grades its own result before a human sees it.
 
-<p align="center"><img src="img/nordstudio-demo.gif" width="230" alt="NordStudiobot video preview"> &nbsp; <img src="img/nordstudio-storyboard.jpg" width="500" alt="NordStudiobot storyboard"></p>
+<p align="center"><img src="slides/nordstudio_01.png" width="100%" alt="NordStudiobot: one line of an idea, a finished video"></p>
 
-<p align="center"><img src="img/nordstudio-covers.jpg" width="740" alt="Generated covers"></p>
+<p align="center"><img src="img/nordstudio-demo.gif" width="230" alt="NordStudiobot video preview"> &nbsp; <img src="img/nordstudio-storyboard.jpg" width="520" alt="NordStudiobot storyboard"></p>
 
-- **Code first, a model only for the rest:** exact rules are enforced by code for free, models are called only where judgement is needed
-- Self-repair before any money is spent: check → fix → check, up to 3 passes; noisy AI critics run twice
-- Any business gets its own look: backgrounds, poses and props are drawn once, verified by a second model and reused
-- Quality gate: frame inspection + a vision model grades the video out of 10; a failed video is rebuilt, not delivered
-- Telegram control panel: ideas, script, build progress, queue, budget guard, access for a team, scheduled auto stream
-- **4–15 min per video**, $0.02–0.30 for a repeat build, about 700 automated checks in 8 test suites
+| | |
+|---|---|
+| <img src="slides/nordstudio_02.png" alt="How it works"> | <img src="slides/nordstudio_03.png" alt="Covers and publishing pack"> |
 
-**Stack:** Python · Claude API · Gemini (images, TTS, vision) · Remotion (React, TypeScript) · FFmpeg · Whisper · Telethon
+<p align="center"><img src="slides/nordstudio_04.png" width="100%" alt="NordStudiobot: result and stack"></p>
 
 ---
 
-## 🎯 Ohotnik — AI Freelance Order Hunter
+## 💈 Salon Assistant Bot — an AI receptionist in Telegram
 
-**Problem:** good freelance jobs disappear in hours; checking several platforms by hand eats the day.
-**Solution:** an agent that collects new jobs, scores each one with an LLM against my skills, and sends the best to Telegram with a ready proposal draft.
+A small salon loses clients while the stylist is busy. The bot answers in the client's language, books with buttons, reminds a day before, asks for a review, brings clients back after 20 days and hands a hard question to a human. The owner manages prices and stylists in a plain Google Sheet.
 
-| Job alert: AI score + proposal draft | Weekly report | Upwork saved searches |
-|---|---|---|
-| <img src="img/ohotnik-alert.png" width="260"> | <img src="img/ohotnik-report.png" width="260"> | <img src="img/ohotnik-upwork.png" width="260"> |
+<p align="center"><img src="slides/salon_01.png" width="100%" alt="Salon Assistant Bot: the problem"></p>
 
-- Runs 24/7 in the cloud (GitHub Actions cron) + a Telegram control panel on the laptop
-- Claude Haiku scores each job 0–100: skills match, hours, budget, price, risks, proposal draft
-- Google Sheets as shared memory: jobs, statuses, AI spend, weekly stats
-- **~$0.0006 per evaluated job**, monthly AI budget cap, retries, plain-language error alerts
-- Ethical by design: public RSS only, no login bypass, no auto-applying
+| | |
+|---|---|
+| <img src="slides/salon_02.png" alt="The solution"> | <img src="slides/salon_03.png" alt="Three roles, one bot"> |
+| <img src="slides/salon_04.png" alt="Result for the client"> | <img src="slides/salon_05.png" alt="Result for the owner"> |
 
-**Stack:** Python · Claude API · Telegram Bot API · Google Sheets API · GitHub Actions · RSS
+<p align="center"><img src="slides/salon_06.png" width="100%" alt="Salon Assistant Bot: how it is built"></p>
 
 ---
 
-## 🎬 YouTube Shorts Factory — from idea to video, controlled from Telegram
+## 🎯 Ohotnik — an AI freelance order hunter
 
-**Problem:** making short videos means writing, voicing, finding images, editing — hours per video.
-**Solution:** one command `/video` in Telegram → a few minutes later a finished draft arrives → **Publish / Redo / Reject**. The system learns from the author's ratings.
+Good freelance jobs disappear in hours. The agent collects new jobs around the clock, scores each one with an LLM against my skills and sends the best to Telegram with a ready proposal draft. It costs about $0.0006 per evaluated job.
 
-<p align="center"><img src="img/konveyer-demo.gif" width="250" alt="demo"> &nbsp; <img src="img/konveyer-storyboard.jpg" width="420" alt="storyboard"></p>
+<p align="center"><img src="slides/ohotnik_01.png" width="100%" alt="Ohotnik: the problem and the solution"></p>
 
-| Channel profile `/profil` | Build report | Draft with decision buttons |
-|---|---|---|
-| <img src="img/konveyer-profile.png" width="260"> | <img src="img/konveyer-report.png" width="260"> | <img src="img/konveyer-draft.png" width="260"> |
+| | |
+|---|---|
+| <img src="slides/ohotnik_02.png" alt="How the hunter works"> | <img src="slides/ohotnik_03.png" alt="Result"> |
 
-- **5 AI agents** in a row: brainstorm → script → editor → virality checker → story checker
-- Voice with 3 fallbacks (Edge TTS → Gemini TTS → offline Piper), word-level subtitles (Whisper)
-- Images: Cloudflare FLUX → **local GPU generation** (SDXL-Lightning) → stock photos
-- Editing: motion-graphics templates synced to the narrator, sound design, −14 LUFS, NVENC
-- **0 € per month** — free tiers and local models only; resumes from the failed step
-
-**Stack:** Python · Gemini API · FFmpeg · Diffusers (CUDA) · faster-whisper · Freesound API · YouTube Data API · Telegram Bot API
+<p align="center"><img src="slides/ohotnik_04.png" width="100%" alt="Ohotnik: how it is built"></p>
 
 ---
 
-## 🛠 Coming next
+## 🎬 YouTube Shorts Factory — from idea to video at €0 per month
 
-**Salon assistant bot** — a Telegram administrator for a hair salon: answers clients about services and prices, and hands the conversation to the owner when it can't help. *In progress.*
+One command, `/video`, and a finished draft arrives a few minutes later with **Publish / Redo / Reject** buttons. Five AI agents write and check the script, the voice has three fallbacks, images are generated on a laptop GPU, and the system learns from the author's decisions.
+
+<p align="center"><img src="slides/konveyer_01.png" width="100%" alt="YouTube Shorts Factory: the problem and the solution"></p>
+
+<p align="center"><img src="img/konveyer-demo.gif" width="230" alt="Shorts Factory video preview"></p>
+
+| | |
+|---|---|
+| <img src="slides/konveyer_02.png" alt="Five agents, voice, images, editing"> | <img src="slides/konveyer_03.png" alt="Control panel"> |
+
+<p align="center"><img src="slides/konveyer_04.png" width="100%" alt="YouTube Shorts Factory: result and stack"></p>
 
 ---
 
-## 📬 Contact
+## 📬 Let's talk
 
-Open to small automation projects: Telegram bots, AI assistants, parsers and integrations (Google Sheets, APIs).
-Write to me via GitHub or Telegram (link on request).
+Open to automation projects for small business: Telegram bots, AI assistants and agents, content pipelines, parsers and integrations with Google Sheets and APIs.
+
+**Telegram:** [t.me/nordsolution](https://t.me/nordsolution) &nbsp;·&nbsp; **Email:** nordconnection9990@gmail.com
+
+Tell me what eats your time every day, and I will show how a bot or an AI agent can take it over.

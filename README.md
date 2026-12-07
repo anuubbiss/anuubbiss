@@ -4,7 +4,7 @@
 
 I build small AI systems that do real work on their own: find, evaluate, create and deliver — and report to Telegram, where a human makes the final decision.
 
-🇷🇺 [Русская версия ниже](#-по-русски)
+🇷🇺 [Русская версия](README_RU.md)
 
 > Source code of these projects is private. A live demo or a code walkthrough is available on request.
 
@@ -80,16 +80,3 @@ I build small AI systems that do real work on their own: find, evaluate, create 
 
 Open to small automation projects: Telegram bots, AI assistants, parsers and integrations (Google Sheets, APIs).
 Write to me via GitHub or Telegram (link on request).
-
----
-
-## 🇷🇺 По-русски
-
-Меня зовут Дима. Делаю **Telegram-ботов и AI-автоматизацию** на Python: системы, которые сами ищут, оценивают, создают и присылают результат в Telegram, а решение принимает человек.
-
-- **NordStudiobot** — ИИ-видеостудия в Telegram: одна строка идеи → готовый ролик на 60 секунд, обложка и тексты для пяти площадок. Сам пишет, чинит, рисует, озвучивает, монтирует и проверяет качество.
-- **Охотник за заказами** — собирает заказы с фриланс-бирж, оценивает их через Claude под мои навыки и присылает лучшие в Telegram с готовым откликом. Работает 24/7 в облаке, ~$0.0006 за оценку заказа.
-- **Фабрика YouTube Shorts** — команда `/video` в Telegram → через несколько минут готовый ролик: сценарий, озвучка, картинки на своей видеокарте, монтаж, звук. 0 € в месяц.
-- **Скоро:** бот-администратор салона красоты.
-
-Код проектов закрыт — покажу демо или разберу код по запросу.
